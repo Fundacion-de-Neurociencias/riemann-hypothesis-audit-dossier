@@ -29,11 +29,11 @@ This repository publishes the complete **verification evidence, cryptographic ce
 
 ## Dossier Contents & Verifiable Artifacts
 
-- **[Preprint Manuscript](manuscript/preprint_rh_grh_epistemic_audit.md)** — Full scientific manuscript formatted for archival dissemination (EdiTXT / Zenodo).
+- **[Preprint Manuscript (Zenodo v1.6)](https://doi.org/10.5281/zenodo.24972227)** — Archival peer-review manuscript (Concept DOI: `10.5281/zenodo.24492309`; local snapshot: [manuscript/preprint_rh_grh_epistemic_audit.md](manuscript/preprint_rh_grh_epistemic_audit.md)).
 - **[Epistemic Verification Protocol](reports/epistemic_verification_protocol.md)** — Exact logical specification of the **8 sequential verification gates** and **Contestability Cards** explaining *what* each gate proves without leaking proprietary tooling internals.
 - **[Mathematical Architecture Primer ("Chapter 0")](reports/mathematical_architecture_primer.md)** — Accessible mathematical exposition combining `remark.pdf` with dependency cartography across `ReciprocityTheory` (`UniformisationConclusion`, fan-in `2,390`) and the 6 real proof motifs (`15,750` unitary theta-lift modules, `109,260` Galois modularity modules, etc.).
 - **[Comparative Forensic Audit: Alpöge vs. Masullo](reports/comparative_audit_alpoge_vs_masullo.md)** — Side-by-side empirical breakdown with exact page/section citations.
-- **[December 2026 Addendum: Alpöge Number-Theory Drop & Masullo Circularity Audit](reports/december_2026_addendum_alpoge_and_masullo.md)** — Forensic contrast of Alpöge's Dec 7 `41`-file `sorry` statement skeleton vs. Nov 20 compiled RH archive, plus independent mechanical circularity audits of Masullo (`certificates/december_2026_addendum_verdicts.json`).
+- **[December 2026 Addendum: Statement-Only Number-Theory Drop & Masullo Circularity Audit](reports/december_2026_addendum_alpoge_and_masullo.md)** — Bit-pinned audit of `statements_only.tar.gz` (`41` files, `7,424` lines, `69,913` bytes, `SHA-256: 8320c39d...`, `EFFECTIVE_GALACTIC` cryptographic assessment via [alpoge_dec7_statements_blueprint_audit.json](certificates/alpoge_dec7_statements_blueprint_audit.json)) plus mechanical circularity updates ([december_2026_addendum_verdicts.json](certificates/december_2026_addendum_verdicts.json)).
 - **[Interactive Epistemic Spine Explorer](visualizations/epistemic_spine_explorer.html)** — Standalone D3 visualization of the 43-stratum DAG, 11 libraries, bottlenecks, and 6 barrier-breaking motifs.
 - **[Certificates & Logs](certificates/)**:
   - [alpoge_rh_kernel_certificate.json](certificates/alpoge_rh_kernel_certificate.json) — Apple M4 Max compilation metrics, SHA-256 digests, and transparent verification limits.
